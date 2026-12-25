@@ -10,7 +10,7 @@
 
 ## About Me
 
-Associate Full Stack AI Engineer with **3+ years** shipping enterprise AI systems in production. I design and deploy LLM-powered applications — from AI agents and RAG pipelines to the cloud-native infrastructure that runs them at scale.
+Associate Full Stack AI Engineer with **3.5+ years** shipping enterprise AI systems in production. I design and deploy LLM-powered applications — from AI agents and RAG pipelines to the cloud-native infrastructure that runs them at scale.
 
 I turn ambiguous business requirements into reliable, measurable, production-grade AI systems.
 
